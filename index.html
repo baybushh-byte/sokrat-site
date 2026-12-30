@@ -1,0 +1,134 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="SOKRAT AI — интеллектуальная студия создания и управления видеоконтентом.">
+<title>SOKRAT AI — Content Studio</title>
+<style>
+*{box-sizing:border-box}
+body{
+ margin:0;
+ background:#0b1018;
+ color:#f1f5f9;
+ font-family:Arial,sans-serif;
+ line-height:1.6;
+}
+header{
+ padding:25px 8%;
+ display:flex;
+ justify-content:space-between;
+ align-items:center;
+ border-bottom:1px solid #253044;
+}
+.logo{font-size:27px;font-weight:800;letter-spacing:3px;color:#50dbc8}
+nav a{color:#b8c5d6;text-decoration:none;margin-left:25px}
+.hero{
+ padding:110px 8% 100px;
+ max-width:1100px;
+}
+.tag{color:#50dbc8;letter-spacing:3px;font-size:13px}
+h1{font-size:clamp(42px,7vw,76px);line-height:1.08;margin:20px 0}
+h1 span{color:#50dbc8}
+.hero p{font-size:19px;color:#aab8ca;max-width:650px}
+.button{
+ display:inline-block;
+ margin-top:25px;
+ padding:14px 28px;
+ background:#50dbc8;
+ color:#08131a;
+ border-radius:8px;
+ text-decoration:none;
+ font-weight:bold;
+}
+section{padding:65px 8%;border-top:1px solid #253044}
+h2{font-size:32px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:20px}
+.card{
+ background:#141e2c;
+ padding:25px;
+ border:1px solid #29394e;
+ border-radius:14px;
+}
+.card h3{color:#50dbc8}
+.card p{color:#aab8ca}
+footer{
+ padding:35px 8%;
+ color:#8d9bad;
+ border-top:1px solid #253044;
+}
+footer a{color:#50dbc8;margin-right:20px}
+@media(max-width:600px){
+ header{flex-direction:column;gap:15px}
+ nav a{margin:0 8px}
+ .hero{padding-top:70px}
+}
+</style>
+</head>
+<body>
+
+<header>
+ <div class="logo">SOKRAT AI</div>
+ <nav>
+  <a href="#about">О проекте</a>
+  <a href="#features">Возможности</a>
+  <a href="#contact">Контакты</a>
+ </nav>
+</header>
+
+<main>
+ <div class="hero">
+  <div class="tag">AI CONTENT CREATION STUDIO</div>
+  <h1>Создавай.<br><span>Управляй.</span><br>Развивайся.</h1>
+  <p>
+   SOKRAT — программная платформа для создания,
+   обработки и управления видеоконтентом.
+   Объединяем инструменты искусственного интеллекта
+   и удобные рабочие процессы в одной студии.
+  </p>
+  <a class="button" href="#about">Узнать о проекте</a>
+ </div>
+
+ <section id="about">
+  <h2>О SOKRAT</h2>
+  <p>
+   SOKRAT AI разрабатывается как единая среда
+   для работы с цифровым контентом.
+   Платформа помогает организовывать производство
+   видео, работать с идеями и управлять публикациями.
+  </p>
+ </section>
+
+ <section id="features">
+  <h2>Возможности платформы</h2>
+  <div class="cards">
+   <div class="card">
+    <h3>Создание контента</h3>
+    <p>Инструменты для организации и подготовки видеоматериалов.</p>
+   </div>
+   <div class="card">
+    <h3>AI-инструменты</h3>
+    <p>Интеллектуальные инструменты для поддержки творческих процессов.</p>
+   </div>
+   <div class="card">
+    <h3>Интеграция TikTok</h3>
+    <p>Подготовка видео и передача контента в TikTok для дальнейшего просмотра, редактирования и публикации пользователем.</p>
+   </div>
+  </div>
+ </section>
+
+ <section id="contact">
+  <h2>Связаться с нами</h2>
+  <p>По вопросам работы платформы и сотрудничества:</p>
+  <p>Контакт поддержки: [УКАЖИТЕ EMAIL ПОДДЕРЖКИ]</p>
+ </section>
+</main>
+
+<footer>
+ <div>© 2026 SOKRAT AI. All rights reserved.</div>
+ <p>Independent software project.</p>
+</footer>
+
+</body>
+</html>
